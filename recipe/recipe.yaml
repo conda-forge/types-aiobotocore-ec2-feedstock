@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.10.0"
+  version: "3.11.0"
 
 package:
   name: types-aiobotocore-ec2
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-aiobotocore-ec2/types_aiobotocore_ec2-${{ version }}.tar.gz
-  sha256: 24101ac81debfec0f8a1cd67a39e26abd4dce0f1952a442ddd6c376e5539cd9e
+  sha256: b9fa07fc8fda73fc1c67e6f3e35dc8ffe12d7fd56706ca583904cde2d4d00549
 
 build:
   number: 0
